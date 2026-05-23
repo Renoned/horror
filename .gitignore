@@ -1,0 +1,20 @@
+# Godot 4+ specific
+.godot/
+*.import
+*.translation
+
+# Export outputs
+/android/
+/web/
+/windows/
+/linux/
+/macos/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.code-workspace
